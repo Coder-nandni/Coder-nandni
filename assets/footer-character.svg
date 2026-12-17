@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 420" role="img" aria-labelledby="title desc">
+  <title id="title">Anime-style developer pointing to social links</title>
+  <desc id="desc">The same stylized young woman developer stands and points toward the portfolio contact links.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1"><stop stop-color="#071022"/><stop offset="1" stop-color="#180b2f"/></linearGradient>
+    <linearGradient id="hair" x1="0" x2="1"><stop stop-color="#6d5dfc"/><stop offset="1" stop-color="#f04fb4"/></linearGradient>
+    <linearGradient id="dress" x1="0" x2="1"><stop stop-color="#18d9e8"/><stop offset="1" stop-color="#7060ff"/></linearGradient>
+    <filter id="glow"><feGaussianBlur stdDeviation="7" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <style>.wave{animation:wave 2.8s ease-in-out infinite;transform-origin:414px 142px}.float{animation:float 4s ease-in-out infinite}.spark{animation:spark 1.8s ease-in-out infinite alternate}@keyframes wave{50%{transform:rotate(-7deg)}}@keyframes float{50%{transform:translateY(-6px)}}@keyframes spark{to{opacity:.25;transform:translateX(12px)}} </style>
+  </defs>
+  <rect width="620" height="420" rx="34" fill="url(#bg)"/>
+  <circle cx="126" cy="120" r="80" fill="#19d7e8" opacity=".1" filter="url(#glow)"/><circle cx="540" cy="82" r="70" fill="#f04fb4" opacity=".1" filter="url(#glow)"/>
+  <g opacity=".25" stroke="#7af7ff" stroke-width="2"><path d="M32 356h556M52 376h516"/><path d="M70 44h80M70 59h44M520 280h54M520 295h30"/></g>
+  <g class="float">
+    <path d="M145 356c5-81 42-132 100-150 29-9 61-9 89 0 59 19 93 70 100 150Z" fill="#111932" stroke="#5eeff4" stroke-width="3"/>
+    <path d="M237 208q49 30 98 0l33 148H206Z" fill="url(#dress)" stroke="#a793ff" stroke-width="3"/>
+    <path d="M265 172h52v51h-52z" fill="#f4b58f"/>
+    <path d="M235 92c2-52 40-78 81-72 44 6 65 43 52 89l-23 58c-28 31-75 28-99-3z" fill="#f6bd98" stroke="#241b45" stroke-width="4"/>
+    <path d="M230 117c-17-55 13-98 75-104 68-5 88 48 65 110l-28-20-8-39c-26 19-60 31-100 33z" fill="url(#hair)" stroke="#241b45" stroke-width="5"/>
+    <path d="M242 91c-9 33-4 63 13 85-30-25-41-70-25-109zM361 78c11 34 5 71-12 94 30-27 41-74 23-111z" fill="#9a70ff" opacity=".6"/>
+    <path d="M272 123q10 7 20 0M322 123q10 7 20 0" fill="none" stroke="#2b1c52" stroke-width="4" stroke-linecap="round"/>
+    <path d="M292 144q10 7 19 0" fill="none" stroke="#bd4e78" stroke-width="3" stroke-linecap="round"/>
+    <path d="M249 105q17-19 36-3M322 102q18-18 37 5" fill="none" stroke="#352366" stroke-width="5" stroke-linecap="round"/>
+    <path d="M244 219q35 28 70 10 35 18 70-10" fill="none" stroke="#f8c8a7" stroke-width="14" stroke-linecap="round"/>
+    <path d="M254 226q-2 63-23 108M338 226q9 66 36 108" fill="none" stroke="#f6bd98" stroke-width="25" stroke-linecap="round"/>
+    <path d="M225 344l-25 12M375 344l25 12" stroke="#f6bd98" stroke-width="14" stroke-linecap="round"/>
+    <path d="M200 358h43M370 358h42" stroke="#2c2451" stroke-width="13" stroke-linecap="round"/>
+    <g class="wave"><path d="M376 225q26-67 45-91" fill="none" stroke="#f6bd98" stroke-width="24" stroke-linecap="round"/><path d="M417 139q31-26 62-10" fill="none" stroke="#f6bd98" stroke-width="19" stroke-linecap="round"/><path d="M462 129l22-22M473 131l28-3M468 139l24 14" stroke="#f6bd98" stroke-width="10" stroke-linecap="round"/><path d="M389 211q-3 30-18 42" fill="none" stroke="#5a4bc5" stroke-width="9"/></g>
+    <circle cx="215" cy="186" r="7" fill="#64f7ff" filter="url(#glow)"/><circle cx="414" cy="79" r="7" fill="#ff66c2" filter="url(#glow)"/>
+  </g>
+  <g font-family="monospace" font-size="15" fill="#8ffaff"><text x="48" y="326">connect( )</text><text x="462" y="328">&lt;hello /&gt;</text></g>
+  <g class="spark" fill="#ff68c5" filter="url(#glow)"><circle cx="496" cy="106" r="4"/><circle cx="528" cy="126" r="3"/><circle cx="548" cy="97" r="4"/></g>
+</svg>

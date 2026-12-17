@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 720" role="img" aria-labelledby="title desc">
+  <title id="title">Anime-style developer sitting with a laptop</title>
+  <desc id="desc">A stylized young woman developer with violet hair sits behind a glowing laptop in a midnight glass scene.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#071022"/><stop offset="1" stop-color="#150b2d"/></linearGradient>
+    <linearGradient id="hair" x1="0" x2="1"><stop stop-color="#6d5dfc"/><stop offset="1" stop-color="#f04fb4"/></linearGradient>
+    <linearGradient id="jacket" x1="0" x2="1"><stop stop-color="#18d9e8"/><stop offset="1" stop-color="#7060ff"/></linearGradient>
+    <linearGradient id="screen" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0b263e"/><stop offset="1" stop-color="#101332"/></linearGradient>
+    <filter id="glow"><feGaussianBlur stdDeviation="10" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <filter id="soft"><feGaussianBlur stdDeviation="22"/></filter>
+    <style>
+      .float{animation:float 4.8s ease-in-out infinite}.blink{animation:blink 4s steps(1) infinite}.pulse{animation:pulse 2.4s ease-in-out infinite}.type{animation:type 1.8s ease-in-out infinite alternate}@keyframes float{50%{transform:translateY(-10px)}}@keyframes blink{0%,46%,50%,100%{opacity:1}48%{opacity:.05}}@keyframes pulse{50%{opacity:.38;transform:scale(1.05)}}@keyframes type{to{opacity:.35;transform:translateX(12px)}}
+    </style>
+  </defs>
+  <rect width="620" height="720" rx="38" fill="url(#bg)"/>
+  <circle cx="90" cy="108" r="76" fill="#19d7e8" opacity=".11" filter="url(#soft)" class="pulse"/>
+  <circle cx="536" cy="196" r="98" fill="#ed4fae" opacity=".12" filter="url(#soft)" class="pulse"/>
+  <g opacity=".3" stroke="#82f7ff" stroke-width="2"><path d="M42 580h536M62 605h496M80 630h460"/><path d="M94 72v80M116 86v52M500 80v64M522 94v42"/></g>
+  <g class="float">
+    <path d="M130 588c18-122 95-185 184-185s165 62 180 185H130Z" fill="#10172f" stroke="#54e8f2" stroke-width="3"/>
+    <path d="M205 432c18-62 66-94 112-94s96 34 110 94l-31 115H238Z" fill="url(#jacket)" stroke="#9a8dff" stroke-width="3"/>
+    <path d="M273 330h80v78h-80z" fill="#f4b58f"/>
+    <path d="M235 255c5-81 59-116 111-105 54 11 78 59 61 128l-30 80c-35 42-97 31-126-5z" fill="#f6bd98" stroke="#241b45" stroke-width="4"/>
+    <path d="M231 276c-23-72 15-139 94-144 79-5 113 59 87 145l-28-22-10-56c-33 24-75 40-125 42z" fill="url(#hair)" stroke="#241b45" stroke-width="5"/>
+    <path d="M244 229c-12 49-2 91 18 116-39-32-52-93-31-143zM400 206c14 48 5 97-16 126 39-32 54-98 30-146z" fill="#9a70ff" opacity=".6"/>
+    <path d="M289 278q13 9 26 0M349 278q13 9 26 0" fill="none" stroke="#2b1c52" stroke-width="5" stroke-linecap="round" class="blink"/>
+    <path d="M315 302q12 9 25 0" fill="none" stroke="#bd4e78" stroke-width="3" stroke-linecap="round"/>
+    <path d="M246 245q20-23 43-3M345 241q20-20 42 4" fill="none" stroke="#352366" stroke-width="6" stroke-linecap="round"/>
+    <path d="M227 381q45 38 100 15 55 23 104-16" fill="none" stroke="#f8c8a7" stroke-width="16" stroke-linecap="round"/>
+    <path d="M242 419q26 75 8 130M385 418q-23 69-5 131" fill="none" stroke="#f6bd98" stroke-width="31" stroke-linecap="round"/>
+    <path d="M245 545l-22 36M378 545l26 36" stroke="#f6bd98" stroke-width="17" stroke-linecap="round"/>
+    <path d="M200 583h202" stroke="#5b54c9" stroke-width="10" stroke-linecap="round"/>
+    <g transform="translate(162 442) rotate(-5)">
+      <path d="M0 110 54 0h252l52 110Z" fill="url(#screen)" stroke="#62eff4" stroke-width="4"/>
+      <path d="M35 87 76 14h198l36 73Z" fill="#0b152e" stroke="#5268b6" stroke-width="2"/>
+      <path d="M68 37h67M68 54h108M68 71h44" stroke="#25e7e6" stroke-width="5" stroke-linecap="round" class="type"/>
+      <path d="M152 37h35M190 54h52M126 71h90" stroke="#ed6bc0" stroke-width="5" stroke-linecap="round" opacity=".8"/>
+      <path d="M-20 110h348l-28 28H10Z" fill="#1a2851" stroke="#79f4f7" stroke-width="3"/>
+    </g>
+    <circle cx="430" cy="370" r="8" fill="#ff63c4" filter="url(#glow)"/><circle cx="203" cy="332" r="6" fill="#67f7ff" filter="url(#glow)"/>
+  </g>
+  <g font-family="monospace" font-size="15" fill="#8ffaff" opacity=".8"><text x="34" y="674">&lt;build /&gt;</text><text x="448" y="674">NANDNI.dev</text></g>
+</svg>

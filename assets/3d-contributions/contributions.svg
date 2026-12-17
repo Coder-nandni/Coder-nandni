@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 330" role="img" aria-labelledby="title desc">
+  <title id="title">Animated contribution visualization placeholder</title>
+  <desc id="desc">A midnight neon isometric contribution grid that is replaced by the GitHub Actions generated graph.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#071022"/><stop offset="1" stop-color="#180b31"/></linearGradient>
+    <linearGradient id="cube" x1="0" x2="1"><stop stop-color="#18d9e8"/><stop offset="1" stop-color="#8e62ff"/></linearGradient>
+    <filter id="glow"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <style>.rise{animation:rise 2.8s ease-in-out infinite alternate}.scan{animation:scan 4s linear infinite}@keyframes rise{to{transform:translateY(-8px)}}@keyframes scan{to{transform:translateX(1020px);opacity:.05}}</style>
+  </defs>
+  <rect width="1200" height="330" rx="24" fill="url(#bg)"/>
+  <g stroke="#2d4771" stroke-width="1" opacity=".65" transform="translate(92 72)">
+    <path d="M0 120 245 0 1008 0 763 120Z" fill="#0c1833"/>
+    <path d="M0 120v55l245 120v-55zM763 120v55l245-120V0z" fill="#09142b"/>
+    <g opacity=".8"><path d="M0 120 245 0 1008 0 763 120"/><path d="M58 111 245 0 1008 0 821 111"/><path d="M116 102 245 0 1008 0 879 102"/><path d="M174 93 245 0 1008 0 937 93"/><path d="M232 84 245 0 1008 0 995 84"/><path d="M290 75 245 0 1008 0 1053 75"/><path d="M348 66 245 0 1008 0 1111 66"/><path d="M406 57 245 0 1008 0 1169 57"/><path d="M464 48 245 0 1008 0 1227 48"/><path d="M522 39 245 0 1008 0 1285 39"/><path d="M580 30 245 0 1008 0 1343 30"/><path d="M638 21 245 0 1008 0 1401 21"/><path d="M696 12 245 0 1008 0 1459 12"/><path d="M754 3 245 0 1008 0 1517 3"/></g>
+    <g class="rise" fill="url(#cube)" filter="url(#glow)"><rect x="80" y="74" width="32" height="20"/><rect x="140" y="48" width="32" height="46"/><rect x="260" y="60" width="32" height="34"/><rect x="380" y="24" width="32" height="70"/><rect x="505" y="70" width="32" height="24"/><rect x="630" y="40" width="32" height="54"/><rect x="752" y="14" width="32" height="80"/><rect x="875" y="56" width="32" height="38"/></g>
+    <path d="M0 120 245 0 1008 0 763 120Z" fill="none" stroke="#65f4f5" stroke-width="3" opacity=".65"/>
+  </g>
+  <path class="scan" d="M92 192h1008" stroke="#ff63c4" stroke-width="3" opacity=".6" filter="url(#glow)"/>
+  <g font-family="monospace" fill="#91fbff"><text x="92" y="292" font-size="18">NANDNI / CONTRIBUTION_MATRIX</text><text x="902" y="292" font-size="16">REFRESHED BY ACTIONS</text></g>
+</svg>

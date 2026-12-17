@@ -1,0 +1,35 @@
+name: Update 3D contribution visualisation
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "17 3 * * 1"
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out profile repository
+        uses: actions/checkout@v4
+
+      - name: Generate isometric contribution graph
+        uses: lowlighter/metrics@latest
+        with:
+          token: ${{ secrets.GITHUB_TOKEN }}
+          user: Coder-nandni
+          template: classic
+          filename: assets/3d-contributions/contributions.svg
+          base: ""
+          config_timezone: Asia/Kolkata
+          plugin_isocalendar: yes
+          plugin_isocalendar_duration: half-year
+
+      - name: Commit refreshed visualisation
+        uses: EndBug/add-and-commit@v9
+        with:
+          message: "chore: refresh 3D contribution visualisation"
+          default_author: github_actions
+          add: "assets/3d-contributions/contributions.svg"
