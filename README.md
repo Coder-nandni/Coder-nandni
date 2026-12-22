@@ -1,183 +1,78 @@
 <div align="center">
-  <img src="./assets/hero-character.svg" width="100%" alt="Nandni, a developer, seated with a laptop" />
+  <img src="./assets/hero-animated.gif" width="100%" alt="Hi, I'm Nandni — Full Stack and React Native Developer" />
 </div>
 
-<h1 align="center">Nandni · Full Stack & React Native Developer</h1>
-
-<p align="center">
-  <a href="https://github.com/Coder-nandni"><img src="https://img.shields.io/badge/GitHub-Coder--nandni-0b1020?style=for-the-badge&logo=github&logoColor=8ffaff" alt="GitHub profile" /></a>
-  <a href="mailto:nandni141144149@gmail.com"><img src="https://img.shields.io/badge/Email-Contact%20Nandni-0b1020?style=for-the-badge&logo=gmail&logoColor=ff6bc5" alt="Email Nandni" /></a>
-  <img src="https://img.shields.io/badge/Status-Open%20to%20opportunities-0b1020?style=for-the-badge&labelColor=151735&color=6d5dfc" alt="Open to opportunities" />
-</p>
-
-<p align="center">I build modern, responsive, user-focused web experiences while growing through full-stack development training and practical projects.</p>
-
-<br />
-
-<table>
-<tr>
-<td width="58%" valign="top">
-
-## About me
-
-I’m Nandni, a BCA third-year student and Full Stack Web Development Trainee. My current work combines responsive frontend interfaces with PHP, MySQL, GitHub, and practical project building.
-
-I’m actively looking for internship and entry-level opportunities where I can keep learning while shipping useful products.
-
-### Current focus
-
-- Responsive web development
-- Frontend foundations with HTML, CSS, JavaScript, and Bootstrap
-- Backend practice with PHP and MySQL
-- Version control and collaboration with GitHub
-
-</td>
-<td width="42%" valign="top">
-
-## Profile card
-
-```text
-┌─────────────────────────────┐
-│  NANDNI / developer profile │
-│  ─────────────────────────  │
-│  BCA · 3rd year             │
-│  Full Stack trainee         │
-│  Ludhiana, Punjab           │
-│                             │
-│  build → learn → share      │
-└─────────────────────────────┘
-```
-
-</td>
-</tr>
-</table>
-
-## Skills I use
-
-<p>
-  <img src="https://img.shields.io/badge/HTML5-0b1020?style=flat-square&logo=html5&logoColor=ff7a59" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-0b1020?style=flat-square&logo=css3&logoColor=63d8ff" alt="CSS3" />
-  <img src="https://img.shields.io/badge/JavaScript-0b1020?style=flat-square&logo=javascript&logoColor=f7df1e" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/Bootstrap-0b1020?style=flat-square&logo=bootstrap&logoColor=ae7cff" alt="Bootstrap" />
-  <img src="https://img.shields.io/badge/PHP-0b1020?style=flat-square&logo=php&logoColor=9b8cff" alt="PHP" />
-  <img src="https://img.shields.io/badge/MySQL-0b1020?style=flat-square&logo=mysql&logoColor=00d9ff" alt="MySQL" />
-  <img src="https://img.shields.io/badge/GitHub-0b1020?style=flat-square&logo=github&logoColor=ffffff" alt="GitHub" />
-  <img src="https://img.shields.io/badge/Canva-0b1020?style=flat-square&logo=canva&logoColor=63f5dc" alt="Canva" />
-</p>
-
-## Selected projects
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### UrbanSolve
-
-A city problem management system for reporting urban issues with images and live location, tracking status, and supporting an admin workflow.
-
-**Stack:** PHP · MySQL · JavaScript · Bootstrap · Leaflet
-
-[View repository →](https://github.com/Coder-nandni/UrbanSolve)
-
-</td>
-<td width="50%" valign="top">
-
-### Home Constructor
-
-A responsive construction service website built with HTML, CSS, and Bootstrap.
-
-[Live demo →](https://coder-nandni.github.io/home-constructor/)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### SheCanFoundation
-
-A public JavaScript project repository from my current project collection.
-
-[View repository →](https://github.com/Coder-nandni/SheCanFoundation)
-
-</td>
-<td width="50%" valign="top">
-
-### Laravel domains project
-
-A Laravel-based project repository used while practicing full-stack development workflows.
-
-[View repository →](https://github.com/Coder-nandni/laravel-domains-project)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### Neon
-
-A small HTML project made just for fun.
-
-[View repository →](https://github.com/Coder-nandni/neon)
-
-</td>
-<td width="50%" valign="top">
-
-### Portfolio work
-
-My public portfolio repositories document ongoing experiments with web interfaces and personal presentation.
-
-[Portfolio repository →](https://github.com/Coder-nandni/Nandni-Web-Developer-Portfolio)
-
-</td>
-</tr>
-</table>
-
-## Education, experience & milestones
-
-<table>
-<tr>
-<td width="33%" valign="top">
-
-**Education**
-
-Bachelor of Computer Applications (BCA), third year, pursuing at Devki Devi Jain Memorial College for Women.
-
-</td>
-<td width="33%" valign="top">
-
-**Experience**
-
-Full Stack Web Development Trainee, 2025–Present. Practicing responsive interfaces, PHP/MySQL, GitHub, and mini projects.
-
-</td>
-<td width="33%" valign="top">
-
-**Milestones**
-
-Participated in a technical hackathon in October 2025 and continues to build practical web projects alongside training.
-
-</td>
-</tr>
-</table>
-
-## GitHub contribution visualisation
-
-This profile includes a generated isometric contribution view. The scheduled workflow refreshes it from GitHub activity without adding JavaScript to this README.
-
 <div align="center">
-  <img src="./assets/3d-contributions/contributions.svg" width="100%" alt="Isometric GitHub contribution visualisation" />
-</div>
-
-## Let’s connect
-
-<div align="center">
-  <img src="./assets/footer-character.svg" width="100%" alt="Nandni pointing toward the contact links" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=900&color=FF6BC5&center=true&vCenter=true&width=640&lines=Full+Stack+Developer;React+Native+Developer;Building+web+%26+mobile+apps;Code+%E2%80%A2+Create+%E2%80%A2+Repeat" alt="Typing animation" />
 </div>
 
 <p align="center">
-  <a href="https://github.com/Coder-nandni"><strong>GitHub</strong></a>
-  ·
-  <a href="mailto:nandni141144149@gmail.com"><strong>Email</strong></a>
+  <a href="https://www.linkedin.com/in/nandni-kumari-a172302a5"><img src="https://img.shields.io/badge/LinkedIn-Connect-7c5cfc?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:nandni141144149@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hello-ff6bc5?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <img src="https://img.shields.io/badge/Ludhiana%2C%20India-Open%20to%20relocate-38bdf8?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Location" />
 </p>
 
-<p align="center"><sub>Designed in a midnight glass palette · built with SVG animation and Markdown</sub></p>
+## 🌸 About me
+
+I'm **Nandni Kumari**, a Software Developer at **Cyberxel, Ludhiana**, building web and mobile applications across the full stack. My day-to-day work spans React.js frontends, Node.js and PHP/Laravel backends, MySQL and MongoDB databases, and React Native apps for Android and iOS.
+
+- 💼 Software Developer @ Cyberxel — Full Stack & React Native
+- 🎓 BCA, Devki Devi Jain Memorial College for Women, Ludhiana (2026)
+- 🏆 Top 15 teams at CodeCrafter 3.0, CT University
+- 📍 Based in Ludhiana · open to Gurugram, Noida and Bengaluru
+- 💬 Ask me about React, React Native, Laravel and building products end to end
+
+## 🧰 My toolbox
+
+**Frontend & Mobile**
+
+![React](https://img.shields.io/badge/React-20232a?style=for-the-badge&logo=react&logoColor=61dafb)
+![React Native](https://img.shields.io/badge/React%20Native-20232a?style=for-the-badge&logo=react&logoColor=61dafb)
+![JavaScript](https://img.shields.io/badge/JavaScript-f7df1e?style=for-the-badge&logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-e34f26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572b6?style=for-the-badge&logo=css3&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-0f172a?style=for-the-badge&logo=tailwindcss&logoColor=38bdf8)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952b3?style=for-the-badge&logo=bootstrap&logoColor=white)
+
+**Backend & Databases**
+
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777bb4?style=for-the-badge&logo=php&logoColor=white)
+![Laravel](https://img.shields.io/badge/Laravel-ff2d20?style=for-the-badge&logo=laravel&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479a1?style=for-the-badge&logo=mysql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47a248?style=for-the-badge&logo=mongodb&logoColor=white)
+
+**Tools**
+
+![Git](https://img.shields.io/badge/Git-f05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-ff6c37?style=for-the-badge&logo=postman&logoColor=white)
+![WordPress](https://img.shields.io/badge/WordPress-21759b?style=for-the-badge&logo=wordpress&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS%20Code-007acc?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+
+## ✨ Featured projects
+
+| Project | What it does |
+| --- | --- |
+| **UrbanSolve** | City problem management system — citizens report urban issues with location and photos so authorities can resolve them faster |
+| **SheCan Foundation** | NGO management system for members, activities and records |
+| **Designer Anjali Studio** | Boutique management dashboard for orders, customers and measurements |
+| **Domain & Hosting Management** | Laravel system to track domains, hosting plans and renewals |
+
+## 📊 GitHub stats
+
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Coder-nandni&show_icons=true&theme=tokyonight&hide_border=true" alt="Nandni's GitHub stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Coder-nandni&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages" />
+</div>
+
+<div align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Coder-nandni&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+</div>
+
+---
+
+<div align="center">
+  <i>Building web & mobile applications that people love to use 💜</i>
+</div>
